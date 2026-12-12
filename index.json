@@ -1,0 +1,151 @@
+{
+  "version": 1,
+  "repo": "OpenIC-Lab/openic-gallery",
+  "reports": [
+    {
+      "slug": "jssc-2026-3636-voltage-reference",
+      "noteNumber": "003",
+      "paperUid": "2026:JSSC-3636",
+      "venue": "JSSC",
+      "year": 2026,
+      "shortCode": "JSSC-3636",
+      "officialRef": "IEEE JSSC 2026 · Sub-ppm/°C Curvature-Compensated & Self-Heated BGR",
+      "doiUrl": "https://doi.org/10.1109/JSSC.2025.3642879",
+      "title": "JSSC 2026 · 0.5 ppm/°C 电压基准复现",
+      "deck": "在 TSMC 65 nm 工艺下复现二阶补偿电压基准，TT 角前仿 TC 达到 0.50 ppm/°C。这里记录斩波、DEM、修调和自加热的复现过程。",
+      "author": "去冰",
+      "authorHandle": "@qubing-ic",
+      "publishedAt": "2026-12-11",
+      "category": "模拟与混合信号",
+      "pdkNode": "65 nm CMOS",
+      "stageTag": "前仿 + 集总热模型",
+      "harness": "AI Agent + Cadence Spectre 19.1",
+      "model": "Autonomous IC Agent",
+      "figureCount": 8,
+      "coverImage": "assets/cover.png",
+      "assets": [
+        "assets/fig-01.png",
+        "assets/fig-02.png",
+        "assets/fig-03.png",
+        "assets/fig-04.png",
+        "assets/fig-05.png",
+        "assets/fig-06.png",
+        "assets/fig-07.png",
+        "assets/fig-08.png"
+      ],
+      "summaryNumbers": [
+        {
+          "value": "0.50 ppm/°C",
+          "label": "TT · 约 10–85 °C 前仿 TC"
+        },
+        {
+          "value": "0.79 / 1.20",
+          "label": "SS / FF · ppm/°C 前仿 TC"
+        },
+        {
+          "value": "0.29 ppm/°C",
+          "label": "−40–85 °C · 简化热模型估算 TC"
+        }
+      ],
+      "disclaimerVersion": "2026-12-11-v1",
+      "source": "github_pr"
+    },
+    {
+      "slug": "isscc-2025-4-6-vref",
+      "noteNumber": "002",
+      "paperUid": "2025:ISSCC-4.6",
+      "venue": "ISSCC",
+      "year": 2025,
+      "shortCode": "ISSCC-4.6",
+      "officialRef": "ISSCC 2025 · Session 4, Paper 4.6",
+      "doiUrl": "https://doi.org/10.1109/ISSCC49661.2025.10904560",
+      "title": "从 −14.9 dB 到 −43.3 dB：ISSCC 2025 全 MOS 电压基准的跨工艺复现",
+      "deck": "同一套 0.8 V 全 MOS 电压基准，从 65 nm LP 迁移到 12 nm FinFET，低频 PSR 改善了约 28 dB。这里记录两轮复现的过程与问题。",
+      "author": "去冰",
+      "authorHandle": "@qubing-ic",
+      "publishedAt": "2026-12-11",
+      "category": "模拟与混合信号",
+      "pdkNode": "65 nm LP → 12 nm FinFET",
+      "stageTag": "跨工艺晶体管级前仿",
+      "harness": "AI Agent + Virtuoso / Spectre",
+      "model": "Autonomous IC Agent",
+      "figureCount": 7,
+      "coverImage": "assets/cover.png",
+      "assets": [
+        "assets/fig-01.png",
+        "assets/fig-02.png",
+        "assets/fig-03.png",
+        "assets/fig-04.png",
+        "assets/fig-05.png",
+        "assets/fig-06.png",
+        "assets/fig-07.png"
+      ],
+      "summaryNumbers": [
+        {
+          "value": "590.5 mV",
+          "label": "12 nm 基准输出"
+        },
+        {
+          "value": "35.5 ppm/°C",
+          "label": "12 nm 温度系数"
+        },
+        {
+          "value": "−43.3 dB",
+          "label": "12 nm 低频 PSR"
+        }
+      ],
+      "disclaimerVersion": "2026-12-11-v1",
+      "source": "github_pr"
+    },
+    {
+      "slug": "isscc-2025-9-5-ldo",
+      "noteNumber": "001",
+      "paperUid": "2025:ISSCC-9.5",
+      "venue": "ISSCC",
+      "year": 2025,
+      "shortCode": "ISSCC-9.5",
+      "officialRef": "ISSCC 2025 · Session 9, Paper 9.5",
+      "doiUrl": "https://doi.org/10.1109/ISSCC49661.2025.10904724",
+      "title": "ISSCC 2025 9.5 Sub-1V / 50 mV-Dropout LDO（RRPB） 复现记录",
+      "deck": "我在 180 nm CMOS 中复现了两组 LDO 工作点，也遇到了一个有意思的问题：主环路相位裕度超过 60°，输出为什么还会振荡？",
+      "author": "去冰",
+      "authorHandle": "@qubing-ic",
+      "publishedAt": "2026-12-11",
+      "category": "模拟与混合信号",
+      "pdkNode": "180 nm CMOS",
+      "stageTag": "前仿",
+      "harness": "AI Agent + Cadence Spectre",
+      "model": "Autonomous IC Agent",
+      "figureCount": 10,
+      "coverImage": "assets/cover.png",
+      "assets": [
+        "assets/fig-01.png",
+        "assets/fig-02.png",
+        "assets/fig-03.png",
+        "assets/fig-04.png",
+        "assets/fig-05.png",
+        "assets/fig-06.png",
+        "assets/fig-07.png",
+        "assets/fig-08.png",
+        "assets/fig-09.png",
+        "assets/fig-10.png"
+      ],
+      "summaryNumbers": [
+        {
+          "value": "45.9–55.8°",
+          "label": "0.9 V 列：1 mA–600 mA 环路相位裕度"
+        },
+        {
+          "value": "16.1 µA",
+          "label": "0.9 V / 0.6 A 列静态电流（1 mA负载）"
+        },
+        {
+          "value": "1.2 A",
+          "label": "0.8 V 工作点最大负载"
+        }
+      ],
+      "disclaimerVersion": "2026-12-11-v1",
+      "source": "github_pr"
+    }
+  ]
+}

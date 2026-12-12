@@ -1,0 +1,47 @@
+{
+  "slug": "isscc-2025-4-6-vref",
+  "noteNumber": "002",
+  "paperUid": "2025:ISSCC-4.6",
+  "venue": "ISSCC",
+  "year": 2025,
+  "shortCode": "ISSCC-4.6",
+  "officialRef": "ISSCC 2025 · Session 4, Paper 4.6",
+  "doiUrl": "https://doi.org/10.1109/ISSCC49661.2025.10904560",
+  "title": "从 −14.9 dB 到 −43.3 dB：ISSCC 2025 全 MOS 电压基准的跨工艺复现",
+  "deck": "同一套 0.8 V 全 MOS 电压基准，从 65 nm LP 迁移到 12 nm FinFET，低频 PSR 改善了约 28 dB。这里记录两轮复现的过程与问题。",
+  "author": "去冰",
+  "authorHandle": "@qubing-ic",
+  "publishedAt": "2026-12-11",
+  "category": "模拟与混合信号",
+  "pdkNode": "65 nm LP → 12 nm FinFET",
+  "stageTag": "跨工艺晶体管级前仿",
+  "harness": "AI Agent + Virtuoso / Spectre",
+  "model": "Autonomous IC Agent",
+  "figureCount": 7,
+  "coverImage": "assets/cover.png",
+  "assets": [
+    "assets/fig-01.png",
+    "assets/fig-02.png",
+    "assets/fig-03.png",
+    "assets/fig-04.png",
+    "assets/fig-05.png",
+    "assets/fig-06.png",
+    "assets/fig-07.png"
+  ],
+  "summaryNumbers": [
+    {
+      "value": "590.5 mV",
+      "label": "12 nm 基准输出"
+    },
+    {
+      "value": "35.5 ppm/°C",
+      "label": "12 nm 温度系数"
+    },
+    {
+      "value": "−43.3 dB",
+      "label": "12 nm 低频 PSR"
+    }
+  ],
+  "disclaimerVersion": "2026-12-11-v1",
+  "source": "github_pr"
+}

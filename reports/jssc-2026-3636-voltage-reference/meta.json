@@ -1,0 +1,48 @@
+{
+  "slug": "jssc-2026-3636-voltage-reference",
+  "noteNumber": "003",
+  "paperUid": "2026:JSSC-3636",
+  "venue": "JSSC",
+  "year": 2026,
+  "shortCode": "JSSC-3636",
+  "officialRef": "IEEE JSSC 2026 · Sub-ppm/°C Curvature-Compensated & Self-Heated BGR",
+  "doiUrl": "https://doi.org/10.1109/JSSC.2025.3642879",
+  "title": "JSSC 2026 · 0.5 ppm/°C 电压基准复现",
+  "deck": "在 TSMC 65 nm 工艺下复现二阶补偿电压基准，TT 角前仿 TC 达到 0.50 ppm/°C。这里记录斩波、DEM、修调和自加热的复现过程。",
+  "author": "去冰",
+  "authorHandle": "@qubing-ic",
+  "publishedAt": "2026-12-11",
+  "category": "模拟与混合信号",
+  "pdkNode": "65 nm CMOS",
+  "stageTag": "前仿 + 集总热模型",
+  "harness": "AI Agent + Cadence Spectre 19.1",
+  "model": "Autonomous IC Agent",
+  "figureCount": 8,
+  "coverImage": "assets/cover.png",
+  "assets": [
+    "assets/fig-01.png",
+    "assets/fig-02.png",
+    "assets/fig-03.png",
+    "assets/fig-04.png",
+    "assets/fig-05.png",
+    "assets/fig-06.png",
+    "assets/fig-07.png",
+    "assets/fig-08.png"
+  ],
+  "summaryNumbers": [
+    {
+      "value": "0.50 ppm/°C",
+      "label": "TT · 约 10–85 °C 前仿 TC"
+    },
+    {
+      "value": "0.79 / 1.20",
+      "label": "SS / FF · ppm/°C 前仿 TC"
+    },
+    {
+      "value": "0.29 ppm/°C",
+      "label": "−40–85 °C · 简化热模型估算 TC"
+    }
+  ],
+  "disclaimerVersion": "2026-12-11-v1",
+  "source": "github_pr"
+}

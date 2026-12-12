@@ -1,0 +1,30 @@
+{
+  "slug": "example-report",
+  "noteNumber": "004",
+  "paperUid": "2025:ISSCC-25.4",
+  "venue": "ISSCC",
+  "year": 2025,
+  "shortCode": "ISSCC-25.4",
+  "officialRef": "ISSCC 2025 · Session 25, Paper 25.4",
+  "doiUrl": "",
+  "title": "示例复现报告标题：关键架构洞察与仿真对标",
+  "deck": "用一两句话概括本次复现的核心电路拓扑、工艺条件与最关键的实验发现。",
+  "author": "YourHandle",
+  "authorHandle": "@your-github-id",
+  "publishedAt": "2026-12-12",
+  "category": "数据转换器 / 模拟与混合信号",
+  "pdkNode": "Generic 28nm CMOS",
+  "stageTag": "晶体管级前仿",
+  "harness": "Claude Code + Spectre / Ngspice",
+  "model": "Claude / DeepSeek",
+  "figureCount": 0,
+  "coverImage": "",
+  "assets": [],
+  "summaryNumbers": [
+    { "value": "62.3 dB", "label": "Nyquist SNDR" },
+    { "value": "17.6 mW", "label": "核心功耗" },
+    { "value": "13.4 fJ/step", "label": "Walden FoM" }
+  ],
+  "disclaimerVersion": "2026-12-11-v1",
+  "source": "github_pr"
+}
