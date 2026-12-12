@@ -9,8 +9,8 @@
   "doiUrl": "https://doi.org/10.1109/ISSCC49661.2025.10904724",
   "title": "ISSCC 2025 9.5 Sub-1V / 50 mV-Dropout LDO（RRPB） 复现记录",
   "deck": "我在 180 nm CMOS 中复现了两组 LDO 工作点，也遇到了一个有意思的问题：主环路相位裕度超过 60°，输出为什么还会振荡？",
-  "author": "去冰",
-  "authorHandle": "@qubing-ic",
+  "author": "analogFree",
+  "authorHandle": "@analogFree",
   "publishedAt": "2026-12-11",
   "category": "模拟与混合信号",
   "pdkNode": "180 nm CMOS",
@@ -46,5 +46,7 @@
     }
   ],
   "disclaimerVersion": "2026-12-11-v1",
-  "source": "github_pr"
+  "source": "github_pr",
+  "authorUrl": "https://github.com/analogFree",
+  "authorAvatarUrl": "https://avatars.githubusercontent.com/u/368076667?v=4"
 }

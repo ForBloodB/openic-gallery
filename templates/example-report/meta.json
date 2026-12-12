@@ -35,5 +35,6 @@
     }
   ],
   "disclaimerVersion": "2026-12-11-v1",
-  "source": "github_pr"
+  "source": "github_pr",
+  "authorUrl": "https://github.com/your-github-id"
 }

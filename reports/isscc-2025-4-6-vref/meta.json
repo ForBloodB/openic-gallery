@@ -9,8 +9,8 @@
   "doiUrl": "https://doi.org/10.1109/ISSCC49661.2025.10904560",
   "title": "从 −14.9 dB 到 −43.3 dB：ISSCC 2025 全 MOS 电压基准的跨工艺复现",
   "deck": "同一套 0.8 V 全 MOS 电压基准，从 65 nm LP 迁移到 12 nm FinFET，低频 PSR 改善了约 28 dB。这里记录两轮复现的过程与问题。",
-  "author": "去冰",
-  "authorHandle": "@qubing-ic",
+  "author": "analogFree",
+  "authorHandle": "@analogFree",
   "publishedAt": "2026-12-11",
   "category": "模拟与混合信号",
   "pdkNode": "65 nm LP → 12 nm FinFET",
@@ -43,5 +43,7 @@
     }
   ],
   "disclaimerVersion": "2026-12-11-v1",
-  "source": "github_pr"
+  "source": "github_pr",
+  "authorUrl": "https://github.com/analogFree",
+  "authorAvatarUrl": "https://avatars.githubusercontent.com/u/368076667?v=4"
 }

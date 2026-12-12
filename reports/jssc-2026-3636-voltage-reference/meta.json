@@ -9,8 +9,8 @@
   "doiUrl": "https://doi.org/10.1109/JSSC.2025.3642879",
   "title": "JSSC 2026 · 0.5 ppm/°C 电压基准复现",
   "deck": "在 TSMC 65 nm 工艺下复现二阶补偿电压基准，TT 角前仿 TC 达到 0.50 ppm/°C。这里记录斩波、DEM、修调和自加热的复现过程。",
-  "author": "去冰",
-  "authorHandle": "@qubing-ic",
+  "author": "analogFree",
+  "authorHandle": "@analogFree",
   "publishedAt": "2026-12-11",
   "category": "模拟与混合信号",
   "pdkNode": "65 nm CMOS",
@@ -44,5 +44,7 @@
     }
   ],
   "disclaimerVersion": "2026-12-11-v1",
-  "source": "github_pr"
+  "source": "github_pr",
+  "authorUrl": "https://github.com/analogFree",
+  "authorAvatarUrl": "https://avatars.githubusercontent.com/u/368076667?v=4"
 }

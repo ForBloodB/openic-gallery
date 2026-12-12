@@ -13,8 +13,8 @@
       "doiUrl": "https://doi.org/10.1109/JSSC.2025.3642879",
       "title": "JSSC 2026 · 0.5 ppm/°C 电压基准复现",
       "deck": "在 TSMC 65 nm 工艺下复现二阶补偿电压基准，TT 角前仿 TC 达到 0.50 ppm/°C。这里记录斩波、DEM、修调和自加热的复现过程。",
-      "author": "去冰",
-      "authorHandle": "@qubing-ic",
+      "author": "analogFree",
+      "authorHandle": "@analogFree",
       "publishedAt": "2026-12-11",
       "category": "模拟与混合信号",
       "pdkNode": "65 nm CMOS",
@@ -48,7 +48,9 @@
         }
       ],
       "disclaimerVersion": "2026-12-11-v1",
-      "source": "github_pr"
+      "source": "github_pr",
+      "authorUrl": "https://github.com/analogFree",
+      "authorAvatarUrl": "https://avatars.githubusercontent.com/u/368076667?v=4"
     },
     {
       "slug": "isscc-2025-4-6-vref",
@@ -61,8 +63,8 @@
       "doiUrl": "https://doi.org/10.1109/ISSCC49661.2025.10904560",
       "title": "从 −14.9 dB 到 −43.3 dB：ISSCC 2025 全 MOS 电压基准的跨工艺复现",
       "deck": "同一套 0.8 V 全 MOS 电压基准，从 65 nm LP 迁移到 12 nm FinFET，低频 PSR 改善了约 28 dB。这里记录两轮复现的过程与问题。",
-      "author": "去冰",
-      "authorHandle": "@qubing-ic",
+      "author": "analogFree",
+      "authorHandle": "@analogFree",
       "publishedAt": "2026-12-11",
       "category": "模拟与混合信号",
       "pdkNode": "65 nm LP → 12 nm FinFET",
@@ -95,7 +97,9 @@
         }
       ],
       "disclaimerVersion": "2026-12-11-v1",
-      "source": "github_pr"
+      "source": "github_pr",
+      "authorUrl": "https://github.com/analogFree",
+      "authorAvatarUrl": "https://avatars.githubusercontent.com/u/368076667?v=4"
     },
     {
       "slug": "isscc-2025-9-5-ldo",
@@ -108,8 +112,8 @@
       "doiUrl": "https://doi.org/10.1109/ISSCC49661.2025.10904724",
       "title": "ISSCC 2025 9.5 Sub-1V / 50 mV-Dropout LDO（RRPB） 复现记录",
       "deck": "我在 180 nm CMOS 中复现了两组 LDO 工作点，也遇到了一个有意思的问题：主环路相位裕度超过 60°，输出为什么还会振荡？",
-      "author": "去冰",
-      "authorHandle": "@qubing-ic",
+      "author": "analogFree",
+      "authorHandle": "@analogFree",
       "publishedAt": "2026-12-11",
       "category": "模拟与混合信号",
       "pdkNode": "180 nm CMOS",
@@ -145,7 +149,9 @@
         }
       ],
       "disclaimerVersion": "2026-12-11-v1",
-      "source": "github_pr"
+      "source": "github_pr",
+      "authorUrl": "https://github.com/analogFree",
+      "authorAvatarUrl": "https://avatars.githubusercontent.com/u/368076667?v=4"
     }
   ]
 }
