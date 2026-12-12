@@ -1,7 +1,7 @@
 {
   "slug": "example-report",
   "noteNumber": "004",
-  "paperUid": "2025:ISSCC-25.4",
+  "paperUid": "ISSCC-2025-25.4",
   "venue": "ISSCC",
   "year": 2025,
   "shortCode": "ISSCC-25.4",
@@ -21,9 +21,18 @@
   "coverImage": "",
   "assets": [],
   "summaryNumbers": [
-    { "value": "62.3 dB", "label": "Nyquist SNDR" },
-    { "value": "17.6 mW", "label": "核心功耗" },
-    { "value": "13.4 fJ/step", "label": "Walden FoM" }
+    {
+      "value": "62.3 dB",
+      "label": "Nyquist SNDR"
+    },
+    {
+      "value": "17.6 mW",
+      "label": "核心功耗"
+    },
+    {
+      "value": "13.4 fJ/step",
+      "label": "Walden FoM"
+    }
   ],
   "disclaimerVersion": "2026-12-11-v1",
   "source": "github_pr"

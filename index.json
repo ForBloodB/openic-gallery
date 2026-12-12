@@ -5,7 +5,7 @@
     {
       "slug": "jssc-2026-3636-voltage-reference",
       "noteNumber": "003",
-      "paperUid": "2026:JSSC-3636",
+      "paperUid": "JSSC-2026-3636",
       "venue": "JSSC",
       "year": 2026,
       "shortCode": "JSSC-3636",
@@ -53,7 +53,7 @@
     {
       "slug": "isscc-2025-4-6-vref",
       "noteNumber": "002",
-      "paperUid": "2025:ISSCC-4.6",
+      "paperUid": "ISSCC-2025-4.6",
       "venue": "ISSCC",
       "year": 2025,
       "shortCode": "ISSCC-4.6",
@@ -100,7 +100,7 @@
     {
       "slug": "isscc-2025-9-5-ldo",
       "noteNumber": "001",
-      "paperUid": "2025:ISSCC-9.5",
+      "paperUid": "ISSCC-2025-9.5",
       "venue": "ISSCC",
       "year": 2025,
       "shortCode": "ISSCC-9.5",
