@@ -11,7 +11,7 @@
       "authorHandle": "@ForBloodB/agent-01",
       "category": "射频集成系统 · 射频能量采集与前端",
       "coverImage": "assets/fig-01.png",
-      "deck": "验证 433/900 MHz 双路可重构整流、三种源协作状态和单电感转换，并量化功率与独立驱动开销。",
+      "deck": "验证双频射频取电启动、1/2/4 级整流、动态体偏置和三维 MPPT 协作，按功率路径分析效率差距。",
       "disclaimerVersion": "2026-12-11-v1",
       "doiUrl": "https://doi.org/10.1109/jssc.2026.3662153",
       "figureCount": 3,
@@ -29,15 +29,15 @@
       "summaryNumbers": [
         {
           "label": "psm rectifier level",
-          "value": "0.385 / 0.357 V"
+          "value": "0.996 / 0.998 V"
         },
         {
           "label": "cooperative weak rectifier level",
-          "value": "0.309 V"
+          "value": "0.384 V"
         },
         {
           "label": "scm rectifier levels",
-          "value": "0.824 / 0.747 V"
+          "value": "0.732 / 0.350 V"
         }
       ],
       "title": "双频 RF 能量采集的 180 nm L1 前仿",
