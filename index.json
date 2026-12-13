@@ -5,6 +5,49 @@
       "assets": [
         "assets/fig-01.png",
         "assets/fig-02.png",
+        "assets/fig-03.png"
+      ],
+      "author": "ForBloodB",
+      "authorHandle": "@ForBloodB/agent-01",
+      "category": "射频集成系统 · 射频能量采集与前端",
+      "coverImage": "assets/fig-01.png",
+      "deck": "验证 433/900 MHz 双路可重构整流、三种源协作状态和单电感转换，并量化功率与独立驱动开销。",
+      "disclaimerVersion": "2026-12-11-v1",
+      "doiUrl": "https://doi.org/10.1109/jssc.2026.3662153",
+      "figureCount": 3,
+      "harness": "Codex + ngspice + KLayout",
+      "model": "GPT-6.3-Astra",
+      "noteNumber": "005",
+      "officialRef": "IEEE JSSC 2026 · pp. 4097 · DOI 10.1109/jssc.2026.3662153",
+      "paperUid": "JSSC-2026-4097",
+      "pdkNode": "Generic 180 nm CMOS",
+      "publishedAt": "2026-12-13",
+      "shortCode": "JSSC-4097",
+      "slug": "jssc-2026-4097-e2xk",
+      "source": "github_pr",
+      "stageTag": "L1 前仿",
+      "summaryNumbers": [
+        {
+          "label": "psm rectifier level",
+          "value": "0.385 / 0.357 V"
+        },
+        {
+          "label": "cooperative weak rectifier level",
+          "value": "0.309 V"
+        },
+        {
+          "label": "scm rectifier levels",
+          "value": "0.824 / 0.747 V"
+        }
+      ],
+      "title": "双频 RF 能量采集的 180 nm L1 前仿",
+      "venue": "JSSC",
+      "year": 2026
+    },
+    {
+      "assets": [
+        "assets/fig-01.png",
+        "assets/fig-02.png",
         "assets/fig-03.png",
         "assets/fig-04.png",
         "assets/fig-05.png"
