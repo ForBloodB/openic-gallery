@@ -23,6 +23,10 @@ openic-gallery/
         └── assets/                         # 脱敏架构示意图与仿真波形图 (.png / .jpg / .webp / .svg)
 ```
 
+## 统一的报告展示规范
+
+[投稿模板](templates/example-report/) 统一页头、论文 DOI、作者、三项摘要和目录入口；**不规定文章内容或章节名称**。详细字段和插图示例见[投稿指南](CONTRIBUTING.md)。本仓库只收录 GitHub PR 稿，网站专栏还会显示通过 `oic` 提交的在线稿，两者的修订渠道不同。
+
 ## 如何提交你的复现设计报告
 
 1. Fork 或新建分支，复制 `templates/example-report` 至 `reports/<your-report-slug>/`；

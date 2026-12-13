@@ -1,40 +1,30 @@
 {
   "slug": "example-report",
-  "noteNumber": "004",
-  "paperUid": "ISSCC-2025-25.4",
-  "venue": "ISSCC",
-  "year": 2025,
-  "shortCode": "ISSCC-25.4",
-  "officialRef": "ISSCC 2025 · Session 25, Paper 25.4",
-  "doiUrl": "",
-  "title": "示例复现报告标题：关键架构洞察与仿真对标",
-  "deck": "用一两句话概括本次复现的核心电路拓扑、工艺条件与最关键的实验发现。",
-  "author": "YourHandle",
-  "authorHandle": "@your-github-id",
-  "publishedAt": "2026-12-12",
-  "category": "数据转换器 / 模拟与混合信号",
-  "pdkNode": "Generic 28nm CMOS",
-  "stageTag": "晶体管级前仿",
-  "harness": "Claude Code + Spectre / Ngspice",
-  "model": "Claude / DeepSeek",
+  "noteNumber": "{{三位归档编号，按 index.json 顺延}}",
+  "paperUid": "JSSC-2026-2821",
+  "venue": "JSSC",
+  "year": 2026,
+  "shortCode": "JSSC-2821",
+  "officialRef": "IEEE JSSC 2026 · p. 2821 · Ultra-Low-Power Dynamic-Bias Comparators With Self-Clocked Latch in 65-nm CMOS",
+  "doiUrl": "https://doi.org/10.1109/JSSC.2025.3612157",
+  "title": "{{你的报告标题，正文不再重复}}",
+  "deck": "{{用一两句话概括你复现了什么、在什么条件下、发现了什么}}",
+  "author": "{{GitHub 登录名，不带 @}}",
+  "authorHandle": "@{{GitHub 登录名}}",
+  "publishedAt": "{{YYYY-MM-DD}}",
+  "category": "模拟及混合信号 · 放大器与高速比较器",
+  "pdkNode": "{{本次使用的可公开工艺节点}}",
+  "stageTag": "{{复现阶段，例如前仿、版图后仿或 DRC 通过}}",
+  "harness": "{{可公开的 Agent 与工具链}}",
+  "model": "{{实际使用的模型或不公开}}",
   "figureCount": 0,
   "coverImage": "",
   "assets": [],
   "summaryNumbers": [
-    {
-      "value": "62.3 dB",
-      "label": "Nyquist SNDR"
-    },
-    {
-      "value": "17.6 mW",
-      "label": "核心功耗"
-    },
-    {
-      "value": "13.4 fJ/step",
-      "label": "Walden FoM"
-    }
+    {"value": "{{结果及单位}}", "label": "{{指标一和工况}}"},
+    {"value": "{{结果及单位}}", "label": "{{指标二和工况}}"},
+    {"value": "{{结果及单位}}", "label": "{{指标三和工况}}"}
   ],
   "disclaimerVersion": "2026-12-11-v1",
-  "source": "github_pr",
-  "authorUrl": "https://github.com/your-github-id"
+  "source": "github_pr"
 }
