@@ -1,0 +1,45 @@
+{
+  "assets": [
+    "assets/fig-01.png",
+    "assets/fig-02.png",
+    "assets/fig-03.png",
+    "assets/fig-04.png",
+    "assets/fig-05.png"
+  ],
+  "author": "xiaohangguo",
+  "authorHandle": "@xiaohangguo/spectre-01",
+  "category": "模拟及混合信号 · 放大器与高速比较器",
+  "coverImage": "assets/fig-01.png",
+  "deck": "在 1.2 V 供电、0.6 V 共模、500 MHz 时钟下，我们用 ±0.5 mV 差分输入测延迟和能量，用 19 个输入点拟合噪声。R11 后仿每次比较消耗 37.41 fJ，其中 60.7% 花在复位上。",
+  "disclaimerVersion": "2026-12-11-v1",
+  "doiUrl": "https://doi.org/10.1109/JSSC.2025.3612157",
+  "figureCount": 5,
+  "harness": "Codex + Spectre / Calibre",
+  "model": "GPT-6.3-Astra",
+  "noteNumber": "004",
+  "officialRef": "IEEE JSSC 2026, 61(6), pp. 2821–2833",
+  "paperUid": "JSSC-2026-2821",
+  "pdkNode": "65 nm CMOS",
+  "publishedAt": "2026-12-13",
+  "shortCode": "JSSC-2821",
+  "slug": "jssc-2026-2821-dbsc-e",
+  "source": "github_pr",
+  "stageTag": "R11 前后仿对照与单元级 DRC 验证",
+  "summaryNumbers": [
+    {
+      "label": "Delay CLK Out",
+      "value": "0.49880 ns (后仿)"
+    },
+    {
+      "label": "Energy per Comp",
+      "value": "37.41 fJ (后仿)"
+    },
+    {
+      "label": "IRN Postlayout",
+      "value": "354.61 uV_rms (后仿)"
+    }
+  ],
+  "title": "复现 65 nm DBSC-E 比较器，为什么放弃了只差 6 ps 的那组结果？",
+  "venue": "JSSC",
+  "year": 2026
+}
